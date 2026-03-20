@@ -16,7 +16,7 @@ export default function App() {
             <p className="invite-label">دعوة زفاف</p>
 
             <h1 className="names">
-              Gadi Mohamed Amine
+              Mohamed Amine
               <span className="ampersand">&amp;</span>
               Ikrame
             </h1>
