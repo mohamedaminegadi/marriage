@@ -59,7 +59,7 @@ export default function App() {
                   <div className="sep-line" />
                 </div>
 
-                <p className="time-text">الساعة 20 مساءً</p>
+                <p className="time-text">الساعة 19:30 مساءً</p>
               </div>
             </div>
 
